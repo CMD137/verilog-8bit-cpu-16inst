@@ -1,0 +1,427 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\Program Files\altera\14.0\projects\CPUUUUUT1\simulation\modelsim
+valu
+Z1 IO0P6LNz_:<2h<l]aO@z4N3
+Z2 V:Xg=:=O4d3e<?dUP;J6]c0
+Z3 dD:\Program Files\altera\14.0\projects\CPUUUUUT1\simulation\modelsim
+Z4 w1734690737
+Z5 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/alu.v
+Z6 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/alu.v
+L0 2
+Z7 OV;L;10.1e;51
+r1
+31
+Z8 o-vlog01compat -work work -O0
+Z9 !s92 -vlog01compat -work work {+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl} -O0
+Z10 !s100 V?e^lnZOz7[fMf;<20CiE3
+Z11 !s108 1735018027.291000
+Z12 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/alu.v|
+Z13 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/alu.v|
+!i10b 1
+!s85 0
+!s101 -O0
+var
+Z14 IbGY1k^P=SRYHK37jmZiXD1
+Z15 V[5MPRdb2;1e4UDB<e:]B42
+R3
+Z16 w1734336540
+Z17 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/ar.v
+Z18 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/ar.v
+L0 2
+R7
+r1
+31
+R8
+R9
+Z19 !s100 ]cVTf0VnPY]?6813^52D?3
+Z20 !s108 1735018027.213000
+Z21 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/ar.v|
+Z22 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/ar.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vclk_div
+Z23 I_P<5?I]lf:3ZzQ9n5G:7S3
+Z24 VBL^JGUH?:P=jZGFZ1=d1L0
+R3
+Z25 w1698587042
+Z26 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/clk_div.v
+Z27 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/clk_div.v
+L0 5
+R7
+r1
+31
+R8
+R9
+Z28 !s100 ?<eHn7@0_08bk>UY0<n>`0
+Z29 !s108 1735018027.654000
+Z30 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/clk_div.v|
+Z31 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/clk_div.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vcontrol
+Z32 Io@d=hEMDSmzYFA:C4>E[J3
+Z33 V`a9lk140neZU8lUP;Rd4E2
+R3
+Z34 w1734626118
+Z35 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/control.v
+Z36 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/control.v
+L0 15
+R7
+r1
+31
+R8
+R9
+Z37 !s100 RMZi<]F^3?mf9n;@>c19d1
+Z38 !s108 1735018027.144000
+Z39 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/control.v|
+Z40 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/control.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vcpu
+Z41 I]YkC_7IF@F8MhGjXT3`:H3
+Z42 V:GAzE2WZ3iW4]cI4ZedGb1
+R3
+Z43 w1734585282
+Z44 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/cpu.v
+Z45 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/cpu.v
+L0 8
+R7
+r1
+31
+R8
+R9
+Z46 !s100 oV2G7IjzzMUKZ:zTUOTT>3
+Z47 !s108 1735018027.073000
+Z48 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/cpu.v|
+Z49 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/cpu.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vCPU_Controller
+Z50 IifLYUEKEzi_dMi^FB^zZK3
+Z51 VgJP;oog[KFk?ZRZKj5F3P2
+R3
+Z52 w1698587044
+Z53 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/CPU_Controller.v
+Z54 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/CPU_Controller.v
+L0 4
+R7
+r1
+31
+R8
+R9
+Z55 n@c@p@u_@controller
+Z56 !s100 kTbO:0o0kRQOIJ?:MaQAm2
+Z57 !s108 1735018027.727000
+Z58 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/CPU_Controller.v|
+Z59 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/CPU_Controller.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vdr
+Z60 IMM6;1nHh4CZf=PP6be_I>1
+Z61 VCVY5c:DI4WF`C5FNFT<UO2
+R3
+Z62 w1734337548
+Z63 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/dr.v
+Z64 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/dr.v
+L0 2
+R7
+r1
+31
+R8
+R9
+Z65 !s100 h[Ui47Yb;lTHZeAJbOoVz2
+Z66 !s108 1735018026.993000
+Z67 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/dr.v|
+Z68 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/dr.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vir
+Z69 IV93G6kOeg3cEi7e>M3cLi2
+Z70 VT6Ro5YGOz[EPI]]@b2oOb3
+R3
+Z71 w1734337446
+Z72 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/ir.v
+Z73 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/ir.v
+L0 4
+R7
+r1
+31
+R8
+R9
+Z74 !s100 Y3bYYACP=@5iCYC1V@Pkd1
+Z75 !s108 1735018026.912000
+Z76 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/ir.v|
+Z77 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/ir.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vlight_show
+Z78 I7MnIS9l2O15l2gP@N1Di^1
+Z79 VD3cz3K@11i^Fh]4:JK=X>2
+R3
+Z80 w1733892848
+Z81 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/light_show.v
+Z82 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/light_show.v
+L0 13
+R7
+r1
+31
+R8
+R9
+Z83 !s100 D7W[UcmV`zlNVjmA>1Wg71
+Z84 !s108 1735018027.576000
+Z85 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/light_show.v|
+Z86 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/light_show.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vpc
+Z87 IhXg]NN3FM<Vc;J=jTDmF93
+Z88 V94W=hBlEnQ3aBo5f0Q;`?3
+R3
+Z89 w1734437774
+Z90 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/pc.v
+Z91 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/pc.v
+L0 2
+R7
+r1
+31
+R8
+R9
+Z92 !s100 dmX4EhE3akjBJZl4gXG5F1
+Z93 !s108 1735018026.834000
+Z94 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/pc.v|
+Z95 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/pc.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vqtsj
+Z96 IBTJ8E3b=z75F8X8cA_SIj0
+Z97 VL__P<B;7Mo?8K9;LcUd[61
+R3
+Z98 w1698587046
+Z99 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/qtsj.v
+Z100 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/qtsj.v
+L0 2
+R7
+r1
+31
+R8
+R9
+Z101 !s100 8Ec8fk5nS9?Wj0X8YUNTP1
+Z102 !s108 1735018027.804000
+Z103 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/qtsj.v|
+Z104 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/qtsj.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vr0
+Z105 Io>ATnhmTfj?eCafNC3RW80
+Z106 VZI5G29LJ=aBdJU9jbFQUZ2
+R3
+Z107 w1734337156
+Z108 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r0.v
+Z109 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r0.v
+L0 2
+R7
+r1
+31
+R8
+Z110 !s100 gVoV=IdGn:eKV5X_e?4OA0
+Z111 !s108 1735018026.442000
+Z112 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r0.v|
+Z113 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r0.v|
+R9
+!i10b 1
+!s85 0
+!s101 -O0
+vr1
+Z114 I9MYH_OcHen:jeZHImPcMF0
+Z115 VQQl<Ra=cSBSk5m2F^]=le1
+R3
+Z116 w1734337154
+Z117 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r1.v
+Z118 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r1.v
+L0 2
+R7
+r1
+31
+R8
+R9
+Z119 !s100 QB:bAV?BF]X;l=hOJaNdK3
+Z120 !s108 1735018026.525000
+Z121 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r1.v|
+Z122 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r1.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vr2
+Z123 IzBGD=4eemFTkKF@S75Xa_2
+Z124 V3Klo>8zmDnMJWabI`Va0z2
+R3
+Z125 w1734337157
+Z126 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r2.v
+Z127 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r2.v
+L0 2
+R7
+r1
+31
+R8
+R9
+Z128 !s100 2aXDX]>edo78K43WWj?X90
+Z129 !s108 1735018027.962000
+Z130 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r2.v|
+Z131 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r2.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vr3
+Z132 IDfUd=l@k]0@8hCC:F`68H2
+Z133 V_KhGA;S=ajcSj:bIL9<mM2
+R3
+Z134 w1734337169
+Z135 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r3.v
+Z136 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r3.v
+L0 2
+R7
+r1
+31
+R8
+R9
+Z137 !s100 ^R@;lW2o=D6hBNLKPVmOe0
+Z138 !s108 1735018028.034000
+Z139 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r3.v|
+Z140 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/r3.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vram
+Z141 IlPTamPe`ai6:A`FC3RFDk2
+Z142 VcEDoYnSl>E^L8L2hnhdb93
+R3
+Z143 w1734937270
+Z144 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/ram.v
+Z145 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/ram.v
+L0 2
+R7
+r1
+31
+R8
+R9
+Z146 !s100 C>8iZO06BZ8:KbDAjh7oB1
+Z147 !s108 1735018026.608000
+Z148 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/ram.v|
+Z149 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/ram.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vTEST1
+!i10b 1
+!s100 0PjcC4z[h8A]YcJc50_5o3
+I57C``eVKPhKVb4ONQ;Te]3
+V?B09NHRLTg3Yg5fKgUSO43
+R3
+w1734940685
+8D:/Program Files/altera/14.0/projects/CPUUUUUT1/TEST1.v
+FD:/Program Files/altera/14.0/projects/CPUUUUUT1/TEST1.v
+L0 29
+R7
+r1
+!s85 0
+31
+!s108 1735018028.182000
+!s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/TEST1.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1|D:/Program Files/altera/14.0/projects/CPUUUUUT1/TEST1.v|
+!s101 -O0
+R8
+!s92 -vlog01compat -work work {+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1} -O0
+n@t@e@s@t1
+vtop
+Z150 I:4aFhC=D>jFBU6gaEI:O21
+Z151 VQz<8fmR>W<YA]ZK>m5Ob>1
+R3
+Z152 w1734936990
+Z153 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/top.v
+Z154 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/top.v
+L0 5
+R7
+r1
+31
+R8
+R9
+Z155 !s100 M`WWTAD]D70MkPJlnFAe43
+Z156 !s108 1735018026.756000
+Z157 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/top.v|
+Z158 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/top.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vx
+Z159 IO<0f7FU`N@Jn@BnEX[=Yg1
+Z160 VACmz^Xboj2zje:I=[[lSX1
+R3
+Z161 w1734337634
+Z162 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/x.v
+Z163 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/x.v
+L0 2
+R7
+r1
+31
+R8
+R9
+Z164 !s100 V8G^3FMFTnYngnNaO0Elg1
+Z165 !s108 1735018027.882000
+Z166 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/x.v|
+Z167 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/x.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vy
+Z168 I=z:aFOAbfR?9j7mIY@GAh0
+Z169 VK50RjLfMTK7=H^Pk[<KXQ2
+R3
+Z170 w1734337692
+Z171 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/y.v
+Z172 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/y.v
+L0 2
+R7
+r1
+31
+R8
+R9
+!i10b 1
+Z173 !s100 WVWJoiLPz8l3XgF7=F@fQ1
+!s85 0
+Z174 !s108 1735018028.106000
+Z175 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/y.v|
+Z176 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/y.v|
+!s101 -O0
+vz
+Z177 IhZReU]35MSjT3]4fV6nf^2
+Z178 VF6cHM8[hAKDBmG>L;0Yek2
+R3
+Z179 w1734359505
+Z180 8D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/z.v
+Z181 FD:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/z.v
+L0 2
+R7
+r1
+31
+R8
+R9
+Z182 !s100 ?fzb4A0aLJGP=8RUF<Ib43
+Z183 !s108 1735018026.682000
+Z184 !s107 D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/z.v|
+Z185 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl|D:/Program Files/altera/14.0/projects/CPUUUUUT1/rtl/z.v|
+!i10b 1
+!s85 0
+!s101 -O0

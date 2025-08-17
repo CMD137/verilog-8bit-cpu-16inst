@@ -1,0 +1,4 @@
+/*数据寄存器*/
+module dr(din, clk,rst, drload, dout);
+
+endmodule

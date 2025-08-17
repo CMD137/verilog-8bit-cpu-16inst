@@ -1,0 +1,5 @@
+/*地址寄存器，输出读写存储器的地址*/
+module ar(din, clk, rst,arload, dout);
+
+	
+endmodule

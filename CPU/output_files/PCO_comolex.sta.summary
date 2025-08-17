@@ -1,0 +1,221 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'SW_choose'
+Slack : -15.395
+TNS   : -888.405
+
+Type  : Slow 1200mV 85C Model Setup 'clk_div:mem|div_clk'
+Slack : -12.741
+TNS   : -810.767
+
+Type  : Slow 1200mV 85C Model Setup 'cpu:mcpu|control:mcontrol|ijmp'
+Slack : -7.708
+TNS   : -59.431
+
+Type  : Slow 1200mV 85C Model Setup 'clk_div:light|div_clk'
+Slack : -7.421
+TNS   : -238.333
+
+Type  : Slow 1200mV 85C Model Setup 'clk_div:delay|div_clk'
+Slack : -4.245
+TNS   : -4.606
+
+Type  : Slow 1200mV 85C Model Setup 'clk'
+Slack : -4.164
+TNS   : -372.761
+
+Type  : Slow 1200mV 85C Model Hold 'SW_choose'
+Slack : -0.952
+TNS   : -2.702
+
+Type  : Slow 1200mV 85C Model Hold 'cpu:mcpu|control:mcontrol|ijmp'
+Slack : -0.597
+TNS   : -4.145
+
+Type  : Slow 1200mV 85C Model Hold 'clk'
+Slack : 0.073
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'clk_div:mem|div_clk'
+Slack : 0.431
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'clk_div:delay|div_clk'
+Slack : 0.485
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'clk_div:light|div_clk'
+Slack : 1.400
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'clk_div:mem|div_clk'
+Slack : -3.201
+TNS   : -193.412
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'SW_choose'
+Slack : -3.201
+TNS   : -162.336
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'clk'
+Slack : -3.000
+TNS   : -153.187
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'clk_div:light|div_clk'
+Slack : -1.487
+TNS   : -68.402
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'clk_div:delay|div_clk'
+Slack : -1.487
+TNS   : -4.461
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'cpu:mcpu|control:mcontrol|ijmp'
+Slack : 0.276
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'SW_choose'
+Slack : -14.444
+TNS   : -829.924
+
+Type  : Slow 1200mV 0C Model Setup 'clk_div:mem|div_clk'
+Slack : -12.026
+TNS   : -762.475
+
+Type  : Slow 1200mV 0C Model Setup 'cpu:mcpu|control:mcontrol|ijmp'
+Slack : -7.364
+TNS   : -56.723
+
+Type  : Slow 1200mV 0C Model Setup 'clk_div:light|div_clk'
+Slack : -6.840
+TNS   : -218.633
+
+Type  : Slow 1200mV 0C Model Setup 'clk'
+Slack : -3.936
+TNS   : -342.303
+
+Type  : Slow 1200mV 0C Model Setup 'clk_div:delay|div_clk'
+Slack : -3.812
+TNS   : -4.066
+
+Type  : Slow 1200mV 0C Model Hold 'SW_choose'
+Slack : -0.954
+TNS   : -2.963
+
+Type  : Slow 1200mV 0C Model Hold 'cpu:mcpu|control:mcontrol|ijmp'
+Slack : -0.404
+TNS   : -2.582
+
+Type  : Slow 1200mV 0C Model Hold 'clk'
+Slack : 0.114
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'clk_div:mem|div_clk'
+Slack : 0.382
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'clk_div:delay|div_clk'
+Slack : 0.430
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'clk_div:light|div_clk'
+Slack : 1.441
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'clk_div:mem|div_clk'
+Slack : -3.201
+TNS   : -193.412
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'SW_choose'
+Slack : -3.201
+TNS   : -167.985
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'clk'
+Slack : -3.000
+TNS   : -153.204
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'clk_div:light|div_clk'
+Slack : -1.487
+TNS   : -68.402
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'clk_div:delay|div_clk'
+Slack : -1.487
+TNS   : -4.617
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'cpu:mcpu|control:mcontrol|ijmp'
+Slack : 0.064
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'SW_choose'
+Slack : -6.490
+TNS   : -366.173
+
+Type  : Fast 1200mV 0C Model Setup 'clk_div:mem|div_clk'
+Slack : -5.237
+TNS   : -308.777
+
+Type  : Fast 1200mV 0C Model Setup 'clk_div:light|div_clk'
+Slack : -3.643
+TNS   : -103.634
+
+Type  : Fast 1200mV 0C Model Setup 'cpu:mcpu|control:mcontrol|ijmp'
+Slack : -2.525
+TNS   : -19.177
+
+Type  : Fast 1200mV 0C Model Setup 'clk_div:delay|div_clk'
+Slack : -1.318
+TNS   : -1.318
+
+Type  : Fast 1200mV 0C Model Setup 'clk'
+Slack : -1.218
+TNS   : -99.945
+
+Type  : Fast 1200mV 0C Model Hold 'SW_choose'
+Slack : -0.436
+TNS   : -1.887
+
+Type  : Fast 1200mV 0C Model Hold 'cpu:mcpu|control:mcontrol|ijmp'
+Slack : -0.200
+TNS   : -1.516
+
+Type  : Fast 1200mV 0C Model Hold 'clk'
+Slack : -0.039
+TNS   : -0.039
+
+Type  : Fast 1200mV 0C Model Hold 'clk_div:mem|div_clk'
+Slack : 0.178
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'clk_div:delay|div_clk'
+Slack : 0.201
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'clk_div:light|div_clk'
+Slack : 0.347
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'SW_choose'
+Slack : -3.000
+TNS   : -180.557
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'clk'
+Slack : -3.000
+TNS   : -131.170
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'clk_div:mem|div_clk'
+Slack : -1.000
+TNS   : -122.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'clk_div:light|div_clk'
+Slack : -1.000
+TNS   : -46.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'clk_div:delay|div_clk'
+Slack : -1.000
+TNS   : -3.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'cpu:mcpu|control:mcontrol|ijmp'
+Slack : 0.300
+TNS   : 0.000
+
+------------------------------------------------------------

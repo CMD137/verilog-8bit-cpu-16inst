@@ -1,0 +1,4 @@
+/*程序计数器，输出当前执行的指令地址*/
+module pc(din, clk, rst,pcload, pcinc, dout);
+
+endmodule
